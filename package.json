@@ -1,0 +1,36 @@
+{
+  "name": "playwright-ts-cucumber",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:chrome": "BROWSER=chromium npm run test",
+    "test:firefox": "BROWSER=firefox npm run test",
+    "test:webkit": "BROWSER=webkit npm run test",
+    "test:headed": "HEADLESS=false npm run test",
+    "test:video": "RECORD_VIDEO=true npm run test",
+    "test:report": "npm run test && echo 'Report generated at: reports/extent-report.html'",
+    "open:report": "open reports/extent-report.html || start reports/extent-report.html",
+    "clean:reports": "rm -rf reports/*"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.4.0",
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.0",
+    "dotenv": "^17.2.2",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "@types/chai": "^5.2.2",
+    "chai": "^6.0.1",
+    "multiple-cucumber-html-reporter": "^3.9.3",
+    "pino": "^9.9.0"
+  }
+}
